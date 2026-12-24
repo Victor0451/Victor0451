@@ -6,14 +6,14 @@ San Salvador de Jujuy, Argentina (UTC-3)
 Construyo y opero los sistemas que cierran el mes de cuatro organizaciones — y los opero yo mismo.
 I build and operate the systems that close the month for four organizations — and I operate them myself.
 
-🌐 **Portfolio / Portfolio:** https://portfolio-pied-kappa-fxm89x4icv.vercel.app
+🌐 **Portfolio:** https://victormlongo.com · [English](https://victormlongo.com/en/)
 💼 LinkedIn: https://www.linkedin.com/in/victor-longo-31965b103/
-📄 CV: https://portfolio-pied-kappa-fxm89x4icv.vercel.app/cv-victor-longo-2026.pdf
+📄 CV: https://victormlongo.com/cv-victor-longo-2026.pdf
 
 ## Qué hago / What I do
 
 - ERP multi-tenant en producción (4 organizaciones, 43 operadores) — Next.js 16 · Prisma · MySQL/PostgreSQL
-- Consola biométrica Hikvision con bridge multi-marca (Adapter Pattern, ISAPI) — repo público abajo
+- Consola biométrica Hikvision con bridge multi-marca (Adapter Pattern, ISAPI)
 - Daemon Go de análisis de mercado con degradación honesta y cómputo en lectura
 - Consola de club con migración FoxPro→web de 1,8M de filas sin big-bang
 - Tooling de agentes: harness sobre Pi, orquestación multi-modelo, ODD/SDD, revisión por lentes
@@ -27,7 +27,7 @@ I build and operate the systems that close the month for four organizations — 
 
 ## Público / Public
 
-- [`reloj`](https://github.com/Victor0451/reloj) — gestión biométrica Hikvision multi-marca
+- [`diag-loop-demo`](https://github.com/Victor0451/diag-loop-demo) — patrón del loop de auto-diagnóstico, con datos sintéticos
 - [`dbf-sync`](https://github.com/Victor0451/dbf-sync) — CLI/TUI Go .dbf→MySQL · `brew install dbf-sync`
 - [`agro-saas`](https://github.com/Victor0451/agro-saas) — SaaS multi-tenant Next.js + Supabase RLS
 
